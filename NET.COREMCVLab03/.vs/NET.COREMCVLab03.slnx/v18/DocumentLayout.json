@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP\\NET.COREMCVLab03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|d:\\asp\\net.coremcvlab03\\net.coremcvlab03\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|solutionrelative:net.coremcvlab03\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|d:\\asp\\net.coremcvlab03\\net.coremcvlab03\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|solutionrelative:net.coremcvlab03\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|d:\\asp\\net.coremcvlab03\\net.coremcvlab03\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|solutionrelative:net.coremcvlab03\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|d:\\asp\\net.coremcvlab03\\net.coremcvlab03\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|solutionrelative:net.coremcvlab03\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|d:\\asp\\net.coremcvlab03\\net.coremcvlab03\\viewcomponents\\bookviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|solutionrelative:net.coremcvlab03\\viewcomponents\\bookviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|d:\\asp\\net.coremcvlab03\\net.coremcvlab03\\views\\shared\\components\\book\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC59DC29-F4B2-487E-8A03-A62B9E0125C5}|NET.COREMCVLab03\\NET.COREMCVLab03.csproj|solutionrelative:net.coremcvlab03\\views\\shared\\components\\book\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Views\\Shared\\Components\\Book\\Default.cshtml",
+              "RelativeDocumentMoniker": "NET.COREMCVLab03\\Views\\Shared\\Components\\Book\\Default.cshtml",
+              "ToolTip": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Views\\Shared\\Components\\Book\\Default.cshtml",
+              "RelativeToolTip": "NET.COREMCVLab03\\Views\\Shared\\Components\\Book\\Default.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T03:08:58.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookViewComponent.cs",
+              "DocumentMoniker": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\ViewComponents\\BookViewComponent.cs",
+              "RelativeDocumentMoniker": "NET.COREMCVLab03\\ViewComponents\\BookViewComponent.cs",
+              "ToolTip": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\ViewComponents\\BookViewComponent.cs",
+              "RelativeToolTip": "NET.COREMCVLab03\\ViewComponents\\BookViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T03:02:45.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Views\\Book\\Create.cshtml",
+              "RelativeDocumentMoniker": "NET.COREMCVLab03\\Views\\Book\\Create.cshtml",
+              "ToolTip": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Views\\Book\\Create.cshtml",
+              "RelativeToolTip": "NET.COREMCVLab03\\Views\\Book\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T02:46:09.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "NET.COREMCVLab03\\Views\\Book\\Index.cshtml",
+              "ToolTip": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "NET.COREMCVLab03\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T02:31:41.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "NET.COREMCVLab03\\Controllers\\BookController.cs",
+              "ToolTip": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Controllers\\BookController.cs",
+              "RelativeToolTip": "NET.COREMCVLab03\\Controllers\\BookController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:29:30.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "NET.COREMCVLab03\\Models\\Book.cs",
+              "ToolTip": "D:\\ASP\\NET.COREMCVLab03\\NET.COREMCVLab03\\Models\\Book.cs",
+              "RelativeToolTip": "NET.COREMCVLab03\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T02:12:08.28Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
