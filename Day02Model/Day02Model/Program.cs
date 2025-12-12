@@ -1,4 +1,9 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
+using Day02Model.Data;
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddDbContext<Day02ModelContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("Day02ModelContext") ?? throw new InvalidOperationException("Connection string 'Day02ModelContext' not found.")));
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
